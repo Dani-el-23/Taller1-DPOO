@@ -1,0 +1,13 @@
+tipo:aqua:500:20.0
+tipo:Oil:2000:8.0
+tipo:Petroleo:1000:6.0
+tipo:Aceite:3000:10.0
+surtidor:MrBeast:aqua:0.0:Oil:0.0:Petroleo:0.0:Aceite:0.0
+surtidor:Bobby:aqua:0.0:Oil:0.0:Petroleo:0.0:Aceite:0.0
+surtidor:Pepe:aqua:0.0:Oil:0.0:Petroleo:0.0:Aceite:0.0
+surtidor:MrBeast:aqua:0.0:Oil:0.0:Petroleo:0.0:Aceite:0.0
+empleado:MrBeast:0
+empleado:John:0
+empleado:Bobby:0
+empleado:Petro:0
+empleado:Pepe:0
